@@ -1,5 +1,5 @@
 schemaVersion: 1
-contentVersion: 1.1.0
+contentVersion: 1.2.0
 scoringVersion: 1.0.0
 disclaimer:
   zh: 自评结果仅供理解症状和就诊沟通参考，不能单独确诊或排除特发性嗜睡症及其他疾病。
@@ -31,16 +31,16 @@ scoreLabel:
   zh: 总分
   en: Total score
 interpretationNote:
-  zh: 总分越高表示报告的睡眠质量越差。采用原版 >5 的参考阈值；不以语言切换改变阈值。
-  en: Higher scores indicate poorer reported sleep quality. The original >5 reference threshold is used in both languages.
+  zh: 总分越高，表示过去一个月的睡眠质量问题越明显。请结合入睡、夜间睡眠和白天状态的具体情况理解结果。
+  en: Higher scores indicate more sleep quality problems over the past month. Consider your difficulties falling asleep, sleeping through the night and functioning during the day.
 sources:
   - title:
       zh: 匹兹堡大学：PSQI
       en: 'University of Pittsburgh: PSQI'
     url: https://www.sleep.pitt.edu/psqi
   - title:
-      zh: PSQI 原版量表
-      en: PSQI original instrument
+      zh: PSQI 量表
+      en: PSQI questionnaire
     url: https://www.sleep.pitt.edu/sites/default/files/assets/Instrument%20Materials/PSQI_AU1.4_eng-USori.pdf
   - title:
       zh: PSQI 计分说明
@@ -210,8 +210,8 @@ sections:
         required: false
         options: *a1
     description:
-      zh: 过去一个月，以下情况使您睡不好的频率是？其他原因未填写时，按原计分规则记为 0。
-      en: How often did each issue disturb sleep in the past month? An unspecified other reason contributes zero under the scoring rules.
+      zh: 过去一个月，以下情况使您睡不好的频率是？如果没有其他影响睡眠的原因，可跳过 5j 的说明和频率。
+      en: How often did each issue disturb sleep in the past month? If there was no other reason, you may skip both the description and frequency for 5j.
   - id: quality
     title:
       zh: 03 · 睡眠质量与白天状态
@@ -366,28 +366,28 @@ sections:
         required: false
         scored: false
     description:
-      zh: 如有同住者，请由其提供观察。这部分不参与计分，不影响提交。
-      en: A partner or roommate may provide these observations. They are not scored and are not required.
+      zh: 如有同住者，可请其提供观察。这部分可以不填，不计入您的睡眠质量总分。
+      en: A partner or roommate may provide these observations. This section is optional and does not contribute to your sleep quality score.
 bands:
   - id: reference
     min: 0
     max: 5
     title:
-      zh: 未超过原版参考阈值
-      en: Within the original reference threshold
+      zh: 暂未提示明显的睡眠质量问题
+      en: No marked sleep quality problems indicated
     explanation:
-      zh: 本次得分未超过原版睡眠质量困难的参考阈值。明显症状仍值得与医生讨论。
-      en: Your score does not exceed the original reference threshold. Significant symptoms can still merit clinical discussion.
+      zh: 您的回答暂未提示明显的整体睡眠质量问题。如果仍有入睡困难、频繁醒来或白天困倦，低分也不能忽略这些困扰。
+      en: Your answers do not currently suggest marked overall sleep quality problems. A low score should not dismiss difficulty falling asleep, frequent awakenings or daytime sleepiness that still troubles you.
     advice: &a2
-      zh: 若症状持续或影响学习、工作及日常生活，建议记录睡眠与症状，并与睡眠医学专业人员讨论。
-      en: If symptoms persist or affect daily life, record your sleep and symptoms and discuss them with a sleep clinician.
+      zh: 可记录上床、入睡、起床时间以及白天状态；如果困扰持续或影响生活，就诊时可带上记录和本次结果。
+      en: Record your bedtimes, time to fall asleep, rising times and daytime symptoms. If difficulties persist or affect daily life, bring these notes and your result to a medical appointment.
   - id: poor
     min: 6
     max: 21
     title:
-      zh: 提示睡眠质量困难
-      en: Suggests sleep quality difficulties
+      zh: 提示存在睡眠质量问题
+      en: Sleep quality problems indicated
     explanation:
-      zh: 本次得分超过原版参考阈值，提示值得进一步了解的睡眠质量问题。
-      en: Your score exceeds the original reference threshold and suggests sleep quality difficulties worth exploring.
+      zh: 您的回答提示，过去一个月存在睡眠质量问题。可以结合各项得分，了解困扰主要来自入睡、夜间睡眠还是白天状态；总分本身不能确定原因。
+      en: Your answers suggest sleep quality problems over the past month. The component scores can help identify difficulties with falling asleep, nighttime sleep or daytime functioning. The total score alone cannot identify the cause.
     advice: *a2

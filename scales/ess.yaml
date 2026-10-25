@@ -1,5 +1,5 @@
 schemaVersion: 1
-contentVersion: 1.1.0
+contentVersion: 1.2.0
 scoringVersion: 1.0.0
 disclaimer:
   zh: 自评结果仅供理解症状和就诊沟通参考，不能单独确诊或排除特发性嗜睡症及其他疾病。
@@ -31,8 +31,8 @@ scoreLabel:
   zh: 总分
   en: Total score
 interpretationNote:
-  zh: 区间依据 ESS 官方成人评分解释。低分不排除睡眠疾病；是否需要评估也取决于症状及生活影响。
-  en: Ranges follow official adult ESS guidance. Low scores do not rule out sleep conditions; symptoms and their impact also matter.
+  zh: 总分越高，表示您在日常情境中越容易打瞌睡。即使得分较低，持续困倦或难以保持清醒也值得就诊了解原因。
+  en: Higher scores indicate a greater tendency to doze in everyday situations. Even with a low score, persistent sleepiness or difficulty staying awake merits medical assessment.
 sources:
   - title:
       zh: ESS 官方说明
@@ -265,23 +265,23 @@ bands:
     min: 0
     max: 5
     title:
-      zh: 正常范围内较低的日间嗜睡
-      en: Lower normal daytime sleepiness
+      zh: 日间打瞌睡倾向较低
+      en: Lower tendency to doze during the day
     explanation:
-      zh: 本次得分处于成人参考正常范围的较低部分。
-      en: Your score is in the lower part of the adult reference range.
+      zh: 您的回答提示，在这些日常情境中较少打瞌睡，得分处于成人正常范围的较低部分。这不代表所有睡眠问题都已排除。
+      en: Your answers suggest little tendency to doze in these situations, within the lower part of the normal adult range. This does not rule out all sleep problems.
     advice: &a1
-      zh: 若症状持续或影响学习、工作及日常生活，建议记录睡眠与症状，并与睡眠医学专业人员讨论。
-      en: If symptoms persist or affect daily life, record your sleep and symptoms and discuss them with a sleep clinician.
+      zh: 可记录何时容易打瞌睡、每晚睡多久，以及小睡后是否清醒。如果困倦持续或影响生活，就诊时可带上记录和本次结果。
+      en: Record when you tend to doze, how long you sleep at night and whether naps help. If sleepiness persists or affects daily life, bring these notes and your result to a medical appointment.
   - id: higher
     min: 6
     max: 10
     title:
-      zh: 正常范围内较高的日间嗜睡
-      en: Higher normal daytime sleepiness
+      zh: 日间打瞌睡倾向在正常范围内偏高
+      en: Tendency to doze at the higher end of the normal range
     explanation:
-      zh: 本次得分仍在成人参考正常范围内。若仍有明显症状，可继续寻求评估。
-      en: Your score remains within the adult reference range. Troublesome symptoms can still warrant assessment.
+      zh: 您的回答提示，日间打瞌睡倾向处于成人正常范围的较高部分。如果您仍觉得难以保持清醒，或困倦影响生活，也应就诊了解原因。
+      en: Your answers place your tendency to doze at the higher end of the normal adult range. Seek assessment if you still struggle to stay awake or sleepiness affects daily life.
     advice: *a1
   - id: mild
     min: 11
@@ -310,6 +310,6 @@ bands:
       zh: 重度日间过度嗜睡
       en: Severe excessive daytime sleepiness
     explanation:
-      zh: 本次得分提示较高的日间嗜睡程度，建议与专业人员讨论症状和安全影响。
-      en: Your score suggests substantial daytime sleepiness. Discuss symptoms and safety implications with a clinician.
+      zh: 您的回答提示，日间嗜睡程度较高，建议尽早就诊。如果驾驶或操作机器时会打瞌睡，应先停止这些活动，并向医生说明。
+      en: Your answers suggest substantial daytime sleepiness. Seek medical assessment soon. If you doze while driving or operating machinery, stop those activities and tell your clinician.
     advice: *a1

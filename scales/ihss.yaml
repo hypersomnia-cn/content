@@ -1,5 +1,5 @@
 schemaVersion: 1
-contentVersion: 1.1.0
+contentVersion: 1.2.0
 scoringVersion: 1.0.0
 disclaimer:
   zh: 自评结果仅供理解症状和就诊沟通参考，不能单独确诊或排除特发性嗜睡症及其他疾病。
@@ -31,11 +31,11 @@ scoreLabel:
   zh: 总分
   en: Total score
 interpretationNote:
-  zh: 严重度区间来自 2022 年 IH 患者研究，描述症状负担，不表示患病概率。
-  en: Severity bands come from a 2022 study of people with IH. They describe symptom burden, not the probability of having IH.
+  zh: 总分越高，表示嗜睡、醒来困难等症状及其对生活的影响越明显。结果描述症状程度，不能用来判断您是否患有特发性睡眠增多。
+  en: Higher scores indicate more severe sleepiness, difficulty waking and effects on daily life. The result describes symptom severity and cannot determine whether you have idiopathic hypersomnia.
 sources:
   - title:
-      zh: IHSS 原版量表
+      zh: IHSS 量表
       en: IHSS assessment form
     url: https://www.hypersomniafoundation.org/document/idiopathic-hypersomnia-severity-scale-ihss/
   - title:
@@ -136,14 +136,14 @@ sections:
             score: 4
       - id: q4
         label:
-          zh: 起床后多久，您的身体和思维才能正常运作？
+          zh: 起床后多久，您才能清醒地思考和活动？
           en: How long after rising until you function fully?
         type: choice
         required: true
         options:
           - id: '0'
             label:
-              zh: 醒来就能正常运作
+              zh: 醒来就能清醒地思考和活动
               en: Immediately
             score: 0
           - id: '1'
@@ -168,7 +168,7 @@ sections:
             score: 4
       - id: q5
         label:
-          zh: 刚醒来时，您会有不合理言行或明显笨拙，例如绊倒、掉东西吗？
+          zh: 刚醒来时，您会说话或做事不合常理，或动作明显不灵活，例如绊倒、掉东西吗？
           en: Soon after waking, do you act irrationally or become very clumsy?
         type: choice
         required: true
@@ -213,8 +213,8 @@ sections:
               en: 2 hours or more
             score: 3
         help:
-          zh: 原表在恰好 1 小时处没有明确归属；请选择最符合通常情况的选项。
-          en: The source does not explicitly assign exactly one hour; choose the option closest to your usual experience.
+          zh: 请按平时的小睡总时长，选择最接近通常情况的选项。
+          en: Choose the option closest to your usual total daytime nap duration.
       - id: q8
         label:
           zh: 通常小睡后，您感觉如何？
@@ -244,7 +244,7 @@ sections:
             score: 3
       - id: q9
         label:
-          zh: 从事不太刺激的活动时，您会难以保持清醒吗？
+          zh: 从事较平静、单调的活动时，您会难以保持清醒吗？
           en: Do you struggle to stay awake during unstimulating activities?
         type: choice
         required: true
@@ -397,11 +397,11 @@ bands:
       zh: 轻度症状负担
       en: Mild symptom burden
     explanation:
-      zh: 本次评分处于研究提出的轻度区间。
-      en: Your score falls in the proposed mild symptom range.
+      zh: 您的回答提示，过去一个月相关症状的整体影响较轻。个别症状仍可能让您困扰，低分也不能排除疾病。
+      en: Your answers suggest a mild overall symptom impact over the past month. Individual symptoms may still be troublesome, and a low score does not rule out a condition.
     advice: &a3
-      zh: 若症状持续或影响学习、工作及日常生活，建议记录睡眠与症状，并与睡眠医学专业人员讨论。
-      en: If symptoms persist or affect daily life, record your sleep and symptoms and discuss them with a sleep clinician.
+      zh: 可记录每天睡多久、醒后多久能清醒，以及嗜睡如何影响学习、工作和生活；就诊或复诊时，可结合这些记录讨论最困扰您的症状。
+      en: Record how long you sleep, how long it takes to feel alert after waking and how sleepiness affects daily life. Use these notes at appointments to discuss the symptoms that trouble you most.
   - id: moderate
     min: 13
     max: 25
@@ -409,8 +409,8 @@ bands:
       zh: 中度症状负担
       en: Moderate symptom burden
     explanation:
-      zh: 本次评分处于研究提出的中度区间。
-      en: Your score falls in the proposed moderate symptom range.
+      zh: 您的回答提示，过去一个月相关症状的整体影响为中等程度。请留意嗜睡、醒来困难及日常活动中哪些方面最受影响。
+      en: Your answers suggest a moderate overall symptom impact over the past month. Consider which difficulties with sleepiness, waking and daily activities affect you most.
     advice: *a3
   - id: severe
     min: 26
@@ -419,8 +419,8 @@ bands:
       zh: 重度症状负担
       en: Severe symptom burden
     explanation:
-      zh: 本次评分处于研究提出的重度区间。
-      en: Your score falls in the proposed severe symptom range.
+      zh: 您的回答提示，过去一个月相关症状的整体影响较重。建议就诊或复诊，具体说明嗜睡和醒来困难对生活造成的影响。
+      en: Your answers suggest a severe overall symptom impact over the past month. Arrange an appointment or follow-up to discuss how sleepiness and difficulty waking affect your life.
     advice: *a3
   - id: very_severe
     min: 39
@@ -429,6 +429,6 @@ bands:
       zh: 非常重度症状负担
       en: Very severe symptom burden
     explanation:
-      zh: 本次评分处于研究提出的非常重度区间。
-      en: Your score falls in the proposed very severe symptom range.
+      zh: 您的回答提示，过去一个月相关症状的整体影响很重。建议尽早就诊或复诊，讨论当前的生活困难和需要的支持。
+      en: Your answers suggest a very severe overall symptom impact over the past month. Arrange an appointment or follow-up soon to discuss daily difficulties and the support you need.
     advice: *a3

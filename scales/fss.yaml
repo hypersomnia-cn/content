@@ -1,5 +1,5 @@
 schemaVersion: 1
-contentVersion: 1.1.0
+contentVersion: 1.2.0
 scoringVersion: 1.0.0
 disclaimer:
   zh: 自评结果仅供理解症状和就诊沟通参考，不能单独确诊或排除特发性嗜睡症及其他疾病。
@@ -34,8 +34,8 @@ scoreLabel:
   zh: 平均分
   en: Mean score
 interpretationNote:
-  zh: 平均分越高，报告的疲劳影响越大。不同疾病和人群的参考阈值不同，本页不作统一的轻中重分级。
-  en: Higher means indicate greater reported fatigue impact. Thresholds vary by condition and population, so no universal severity categories are assigned.
+  zh: 平均分越高，表示过去一周疲劳对生活的影响越大。请结合受影响的活动理解结果，分数本身不能确定疲劳的原因。
+  en: Higher mean scores indicate a greater impact of fatigue on your life over the past week. Consider which activities are affected; the score alone cannot identify the cause of fatigue.
 sources:
   - title:
       zh: Valko 等：FSS 验证研究
@@ -305,7 +305,7 @@ sections:
             score: 7
       - id: q7
         label:
-          zh: 疲劳妨碍我履行某些职责。
+          zh: 疲劳妨碍我完成一些应做的事情。
           en: Fatigue interferes with my responsibilities.
         type: choice
         required: true
@@ -434,11 +434,11 @@ bands:
     min: 1
     max: 7
     title:
-      zh: 疲劳影响的连续评分
-      en: Continuous fatigue impact score
+      zh: 疲劳对生活的影响
+      en: Impact of fatigue on daily life
     explanation:
-      zh: 请结合具体题目和日常功能理解得分；此分数不能判断疲劳的原因。
-      en: Consider individual responses and everyday functioning. This score does not determine the cause of fatigue.
+      zh: 您的结果以 1–7 分的平均分表示。越接近 7 分，表示您越认同疲劳影响了活动、工作或日常生活的描述；可回看哪些题目得分较高。
+      en: Your result is a mean score from 1 to 7. Scores closer to 7 indicate stronger agreement that fatigue affects your activities, work or daily life. Review the items you rated most highly.
     advice:
-      zh: 若症状持续或影响学习、工作及日常生活，建议记录睡眠与症状，并与睡眠医学专业人员讨论。
-      en: If symptoms persist or affect daily life, record your sleep and symptoms and discuss them with a sleep clinician.
+      zh: 可记录疲劳何时出现、哪些活动最费力，以及休息后是否缓解。如果疲劳持续或影响生活，就诊时可带上这些记录。
+      en: Record when fatigue occurs, which activities are hardest and whether rest helps. If fatigue persists or affects daily life, bring these notes to a medical appointment.
